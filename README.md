@@ -14,9 +14,9 @@ AI Infra 与具身 Agent 的作品集、博客和教学空间。
 - `/learn/fsspec-relative-path/`：文件名与列表的路径练习。浏览器比较六种预设流程，下载包重跑公开修复前后的真实文件传输；首页练习入口直达 `#path-demo`。
 - `/learn/jev-decision-model/`：从随附的 CPU 推箱子策略进入候选打分、训练和页面按钮选择。
 - `/learn/bonsai-low-bit/`：先在浏览器里操作三值打包并复制当前 Python 示例，再进入 CPU / QAT 教学与 27B、35B、122B 单卡部署。`#ternary-demo` 可直接打开编码实验。
-- `/contributions/`：参与贡献的开源项目。首页展示 6 个重点项目，完整页列出已核对的 22 个项目；点击卡片，直接查看本人在对应仓库已合并的 PR。修复选读直链 TileLang、Agent Retrieval Bench、DeepSpeed 的具体修复，日期按北京时间显示。
+- `/contributions/`：参与贡献的开源项目。首页展示 6 个重点项目，完整页列出已收录的 23 个项目；点击卡片，直接查看本人在对应仓库已合并的 PR。修复选读直链 Mooncake、JuiceFS、TileLang 的具体修复，日期按北京时间显示。
 - `/about/`：公开职业经历、教育，以及推理 / GPU、Agent 可靠性两组案例入口。旧版 PDF 简历已从主要入口撤下，原文件保留以兼容历史链接。首页联系区和关于页显示现有公开邮箱，方便没有默认邮件客户端的读者直接复制。
-- `/contributions/stories/`：PR 背后的修复过程。先展示文章，再展开 2026-10-28 核对的 90 条公开合并记录，支持关键词、项目和“已有复盘”筛选；项目卡片仍直接打开 GitHub。
+- `/contributions/stories/`：PR 背后的修复过程。先展示文章，再展开 2026-11-26 整理的 110 条公开合并记录（历史基线加增量补录，非当日全量），支持关键词、项目和“已有复盘”筛选；项目卡片仍直接打开 GitHub。
 
 纯静态 HTML/CSS/JavaScript；Python 标准库生成内容页。访问网站不需要 Python、账号或后台。保留旧 `details.html` 地址，以便已有分享链接继续可用。
 
@@ -50,6 +50,7 @@ python -X utf8 scripts/new_content.py blog my-first-note "文章标题" --descri
 
 | 栏目 | 文章 / 专题 | 源文件 |
 |---|---|---|
+| 博客 | C++ 在跑，为什么其他 Python 线程还得等？ | `content/posts/mooncake-single-registration-gil.md` |
 | 博客 | 给桐人和亚丝娜做一张黑金 PCB 通行证 | `content/posts/sao-enig-pcb.md` |
 | 博客 | TileLang：返回 False 之前，字典已经被改了 | `content/posts/tilelang-descriptor-map.md` |
 | 博客 | 一个标量参数，为什么让 DeepSpeed 初始化失败？ | `content/posts/deepspeed-scalar-byte-view.md` |
@@ -125,7 +126,7 @@ assets/images/                已公开项目的开发演示图片
 - Bonsai 导读核对至 2026-10-21：三款权重已公开。35B 历史固定步数热解码 59.33 / 49.85、122B 历史短请求 CLI 21.72–24.00、27B 公开路径 9.37 token/s，测试口径不同；27B 私有 Graph 13.02 仅为实验结论，便携 GPU 未验证，不发布。本轮优化已停止。保留 R35-8192 与未完成全专家 QAT 的区别、便携入口验证范围及质量限制，历史博客只补当前部署入口。
 - Bonsai 编码小实验的随附 Python 示例只使用标准功能。仓库 CPU 检查点测试使用 POSIX 目录同步，教程按 Linux CPU 路线说明；没有宣称 Windows 原生支持或完整 122B 一键复刻。
 - 三值编码交互只在浏览器本地计算，不调用模型或估算显存。反馈链接打开现有公开邮箱，预填文章链接与当前输入，由读者自行检查发送；没有自动收集、上传或新增后台。
-- 贡献项目名单于 2026-10-28 按 GitHub 公开搜索与 PR API 核对，共 22 个仓库、90 条已合并 PR；各条原始链接和合并时间保存在 `content/contributor-projects.json`。Contributor 表示有公开合并贡献，不表示维护者或核心成员身份。项目卡片限定 `author:adenzhou1350`、`is:pr`、`is:public`、`is:merged` 和对应的 `repo:`，打开实时结果；全量入口排除本人名下仓库。页面展示的项目数是核对日快照；修复记录索引的 PR 总数也明确标注核对日期，不代表实时数量。`recent` 是人工选择的三条具体修复，并非全量动态；只从已核对的公开合并记录中选择。新增项目或更换近期改动时核对合并证据、更新日期并重建；已有项目后续合并的 PR 会自动出现在 GitHub 查询中。`contributions.json` 和 `oss-stats.json` 仅保留为历史数据。
+- 贡献列表于 2026-11-26 整理为 23 个项目、110 条已合并记录：11 月 3 日的 101 条历史基线，加本轮按公开 PR 页面与原始 API 快照核对的 9 条。当前 API 全量搜索不可用，明确不是截至当天的完整清单；未合入关闭或待审 PR 不计入。各条公开链接和合并时间保存在 `content/contributor-projects.json`，`coverage_note` 随页面显示范围。Contributor 表示有公开合并贡献，不表示维护者或核心成员。项目卡片仍打开按作者/仓库筛选的 GitHub 实时合并搜索；`recent` 仅为人工选读。旧 `contributions.json` 和 `oss-stats.json` 仍是历史数据。
 - Jev 导读依据公开仓库 `3a55d60` 的三节课、安装说明与实验记录。推箱子为独立 CNN；页面按钮使用冻结的 Qwen3.5-0.8B 与共享打分头，保留模型快照、合成数据和评测范围。随附页面 head 的原始底座 revision 未公开，默认下载后按训练个人 head 的路线操作，匹配文件指纹的快照可走随附 head 路线。演示截图取自该仓库 `docs/assets/demo-sokoban.jpg`，按项目 MIT 许可使用；不是本站在线模型服务。
 - 保留的 Nest 历史图片取自其公开仓库 `docs/assets/overview.jpg`，使用合成示例；目前不在公开页面展示。
 - 博客保留实验条件与失败边界；浏览器缓存演示仅解析字符串，不调用模型，也不提供性能数字。

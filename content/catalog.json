@@ -1,5 +1,20 @@
 [
   {
+    "slug": "mooncake-single-registration-gil",
+    "section": "blog",
+    "title": "C++ 在跑，为什么其他 Python 线程还得等？",
+    "description": "Mooncake 的单次内存注册和注销仍拿着 GIL。记录两行修复的作用范围，以及怎样用真实调用检查其他 Python 线程能否继续运行。",
+    "category": "开源笔记",
+    "date": "2026-11-26",
+    "minutes": 4,
+    "tags": ["Mooncake", "Python", "C++", "GIL", "pybind11"],
+    "source": "content/posts/mooncake-single-registration-gil.md",
+    "kind": "PR 复盘",
+    "source_url": "https://github.com/kvcache-ai/Mooncake/pull/4019",
+    "contribution_prs": ["https://github.com/kvcache-ai/Mooncake/pull/4019"],
+    "home_featured": true
+  },
+  {
     "slug": "sao-enig-pcb",
     "section": "blog",
     "title": "给桐人和亚丝娜做一张黑金 PCB 通行证",
