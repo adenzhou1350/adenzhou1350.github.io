@@ -1,5 +1,5 @@
 {
-  "checked_date": "2026-11-26",
+  "checked_date": "2026-12-07",
   "projects": [
     {
       "repository": "vllm-project/vllm",
@@ -572,6 +572,12 @@
       "description": "修复 HTTP 流、文件缓存、异步读写与预取任务清理，保留调用方的读写选项。",
       "featured": false,
       "pull_requests": [
+        {
+          "number": 2362,
+          "title": "Honor same_scheme in HTTP directory listings",
+          "url": "https://github.com/fsspec/filesystem_spec/pull/2362",
+          "merged_at": "2026-11-26T15:48:33Z"
+        },
         {
           "number": 2350,
           "title": "Preserve line lookahead in HTTP streaming files",
