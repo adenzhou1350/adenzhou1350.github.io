@@ -1,5 +1,19 @@
 [
   {
+    "slug": "nvfp4-router-weight",
+    "section": "blog",
+    "title": "一个路由权重，被乘了两次",
+    "description": "vLLM 的 NVFP4 专家把输入端已经用过的权重又乘到了输出。记录几行修复，以及 B300 上的小型数值回归和真实模型入口验证。",
+    "category": "开源笔记",
+    "date": "2026-12-07",
+    "minutes": 3,
+    "tags": ["vLLM", "MoE", "NVFP4", "B300"],
+    "source": "content/posts/nvfp4-router-weight.md",
+    "kind": "验证记录 · PR 待审",
+    "source_url": "https://github.com/vllm-project/vllm/pull/64047",
+    "home_featured": false
+  },
+  {
     "slug": "mooncake-single-registration-gil",
     "section": "blog",
     "title": "C++ 在跑，为什么其他 Python 线程还得等？",

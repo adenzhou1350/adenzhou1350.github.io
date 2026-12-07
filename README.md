@@ -50,6 +50,7 @@ python -X utf8 scripts/new_content.py blog my-first-note "文章标题" --descri
 
 | 栏目 | 文章 / 专题 | 源文件 |
 |---|---|---|
+| 博客 | 一个路由权重，被乘了两次 | `content/posts/nvfp4-router-weight.md` |
 | 博客 | C++ 在跑，为什么其他 Python 线程还得等？ | `content/posts/mooncake-single-registration-gil.md` |
 | 博客 | 给桐人和亚丝娜做一张黑金 PCB 通行证 | `content/posts/sao-enig-pcb.md` |
 | 博客 | TileLang：返回 False 之前，字典已经被改了 | `content/posts/tilelang-descriptor-map.md` |
@@ -130,6 +131,7 @@ assets/images/                已公开项目的开发演示图片
 - Jev 导读依据公开仓库 `3a55d60` 的三节课、安装说明与实验记录。推箱子为独立 CNN；页面按钮使用冻结的 Qwen3.5-0.8B 与共享打分头，保留模型快照、合成数据和评测范围。随附页面 head 的原始底座 revision 未公开，默认下载后按训练个人 head 的路线操作，匹配文件指纹的快照可走随附 head 路线。演示截图取自该仓库 `docs/assets/demo-sokoban.jpg`，按项目 MIT 许可使用；不是本站在线模型服务。
 - 保留的 Nest 历史图片取自其公开仓库 `docs/assets/overview.jpg`，使用合成示例；目前不在公开页面展示。
 - 博客保留实验条件与失败边界；浏览器缓存演示仅解析字符串，不调用模型，也不提供性能数字。
+- 2026-12-07 的 NVFP4 笔记依据公开 PR #64047 的数值回归与训练模型入口记录，标明 PR 待审、Codex 辅助和固定 281 源码 overlay 的范围，保留退出清理警告。文章进入博客目录、RSS 和站点地图；`home_featured: false`，已合并贡献列表与首页精选沿用原内容。网页整理没有重跑 GPU。
 - 2026-10-13 发布的 TileLang 案例依据已合并 PR #3400 的历史测试；Bonsai 案例依据公开提交 `01c01ff8a913bf03cf8af7c659984af445f79f93`，区分 122B 文本路径与 35B R35-8192 的显存口径，保留质量门槛与复现范围。写作时未重跑 GPU 实验。首页自动展示最新两篇，Bonsai 导读与实测案例互链。
 - 2026-10-13 补充三个公开仓库的使用与证据入口：Bonsai 的标准库检查只校验公开文件和摘要算术；kernel_opt_agent 入口区分已试跑的轻量快照与仅核对源码的集成分支；minimind-diffusion 的出处页区分不同规模、不同训练阶段的历史观察。网站没有把这些整理写成新的性能结果。
 - 原有私人试学课程未复制到这个公开网站。
