@@ -1,5 +1,17 @@
 [
   {
+    "name": "Scout",
+    "repo": "scout",
+    "category": "开源工具",
+    "description": "选好仓库、模型和预算，持续查源码、Issue 和相关 PR。把问题线索、已有讨论和下一步交给你常用的编程 Agent，继续复现和修复。",
+    "tags": ["编程 Agent", "开源研究", "Skill", "MIT"],
+    "status": "已开源 · 附中文上手步骤",
+    "boundary": "Scout 负责调查和交接线索，编程 Agent 接手验证与实现。模型调用使用你自己的配置和预算。",
+    "url": "https://github.com/adenzhou1350/scout",
+    "guide": "https://github.com/adenzhou1350/scout/blob/main/docs/quickstart.md",
+    "guide_label": "中文上手步骤"
+  },
+  {
     "name": "Jev 决策模型实战",
     "repo": "jev-decision-teaching",
     "category": "教学与研究",

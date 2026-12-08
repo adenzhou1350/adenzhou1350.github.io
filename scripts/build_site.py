@@ -305,9 +305,9 @@ def home(catalog, projects, contributions):
   </div>
   <nav class="work-index" aria-label="首页内容索引">
     <div class="work-index-heading"><span class="eyebrow">EXPLORE THE WORK</span><span>代码 / 实验 / 笔记</span></div>
-    <a href="/blog/bonsai-5090-experiment/"><span class="work-index-number">01</span><div><strong>Bonsai · 低比特量化</strong><span>单卡 122B MoE，显存与质量实测</span></div><span aria-hidden="true">↗</span></a>
-    <a href="/learn/jev-decision-model/"><span class="work-index-number">02</span><div><strong>Jev · 决策模型</strong><span>从 CPU 推箱子学候选动作打分</span></div><span aria-hidden="true">↗</span></a>
-    <a href="/blog/"><span class="work-index-number">03</span><div><strong>工程笔记</strong><span>上游修复、量化实验与故障复盘</span></div><span aria-hidden="true">↗</span></a>
+    <a href="/projects/#scout"><span class="work-index-number">01</span><div><strong>Scout · 开源线索</strong><span>帮编程 Agent 找值得继续查的问题</span></div><span aria-hidden="true">↗</span></a>
+    <a href="/blog/bonsai-5090-experiment/"><span class="work-index-number">02</span><div><strong>Bonsai · 低比特量化</strong><span>单卡 122B MoE，显存与质量实测</span></div><span aria-hidden="true">↗</span></a>
+    <a href="/learn/jev-decision-model/"><span class="work-index-number">03</span><div><strong>Jev · 决策模型</strong><span>从 CPU 推箱子学候选动作打分</span></div><span aria-hidden="true">↗</span></a>
   </nav>
 </section>
 <section class="contributor-strip" id="open-source" aria-labelledby="home-contributor-title">
@@ -348,7 +348,7 @@ def home(catalog, projects, contributions):
 </section>
 <section class="contact-strip home-contact"><div><p class="eyebrow">GET IN TOUCH</p><h2>聊聊具体的工程问题。</h2><p>具身 Agent、模型推理或开源协作，都可以发邮件联系。</p><p>邮箱：<span>{esc(EMAIL)}</span></p></div><a class="button" href="mailto:{EMAIL}">发邮件<span aria-hidden="true">↗</span></a></section>
 </div>'''
-    return page("AI Infra 与具身 Agent", "周栩丞 Aden Zhou 的公开代码与工程记录：Bonsai 低比特量化、Jev 决策模型教学、开源贡献和技术笔记。", body)
+    return page("AI Infra 与具身 Agent", "周栩丞 Aden Zhou 的公开代码与工程记录：Scout 开源研究工具、Bonsai 低比特量化、Jev 决策模型教学与技术笔记。", body)
 
 
 def project_page(projects):
@@ -357,9 +357,9 @@ def project_page(projects):
         guide = external(item['guide'], item['guide_label']) if item['guide'].startswith('http') else f'<a class="text-link" href="{item["guide"]}">{item["guide_label"]}<span class="arrow">→</span></a>'
         if item.get('deployment'):
             guide = external(item['deployment'], '下载与部署') + guide
-        cards.append(f'''<article class="project-page-card"><p class="eyebrow">{esc(item['category'])}</p><h2>{esc(item['name'])}</h2><span class="badge">{esc(item['status'])}</span><p style="margin-top:20px">{esc(item['description'])}</p><ul class="tag-list">{''.join(f'<li>{esc(tag)}</li>' for tag in item['tags'])}</ul><p class="project-boundary">{esc(item['boundary'])}</p><div class="project-links">{external(item['url'],'GitHub 仓库')}{guide}</div></article>''')
+        cards.append(f'''<article class="project-page-card" id="{esc(item['repo'])}"><p class="eyebrow">{esc(item['category'])}</p><h2>{esc(item['name'])}</h2><span class="badge">{esc(item['status'])}</span><p style="margin-top:20px">{esc(item['description'])}</p><ul class="tag-list">{''.join(f'<li>{esc(tag)}</li>' for tag in item['tags'])}</ul><p class="project-boundary">{esc(item['boundary'])}</p><div class="project-links">{external(item['url'],'GitHub 仓库')}{guide}</div></article>''')
     body = page_hero("PROJECTS / BUILD & EXPLORE", "项目", "我做的工具和模型实验，也包括在其他开源项目上做的扩展。使用方法和当前进度都在各自的仓库里。", f'{len(projects):02d} PROJECTS') + '<div class="shell page-content"><div class="project-page-grid">' + ''.join(cards) + '</div></div>'
-    return page("项目", "Jev 决策模型实战、Bonsai 低比特教学、minimind-diffusion 与 Agent 工具：项目介绍、使用方法和当前进度。", body, "/projects/", "projects")
+    return page("项目", "Scout 开源研究工具、Jev 决策模型实战、Bonsai 低比特教学与其他实验：项目介绍、使用方法和当前进度。", body, "/projects/", "projects")
 
 
 def blog_page(catalog):
